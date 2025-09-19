@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <!--<link href="style.css" rel="stylesheet" type="text/css" />-->
+</head>
+<style>
+.responsive-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+</style>
+<body>
+ <div> 
+	<iframe id="iton5" class="responsive-iframe" src="" allowFullScreen="allowFullScreen"></iframe>
+</div>
+<script>
+  var path = new URL(window.location);
+        var formUrl = path.searchParams.get('page');
+        var url = decodeURIComponent(formUrl)
+        document.getElementById('iton5').src = url
+</script>		
+		        
+<!--<script>
+var URL = require('url').URL;
+let url = new URL('https://example.com/?name=Deepak&age=20');
+let params = new URLSearchParams(url.search.substring(1));
+let name = params.get("name"); // is the string "Deepak"
+let age = parseInt(params.get("age"), 10); // is the number 20
+console.log(name) // Deepak
+console.log(age) // 20
+</script>-->
+</body>
+
+</html>
